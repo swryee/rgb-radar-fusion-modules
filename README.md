@@ -2,7 +2,7 @@
 
 Selected, data-free implementation excerpts from a larger detection research codebase, not a complete reproduction of its training pipeline. No evaluation numbers, datasets, weights or private paths are included. This repository is public; its synthetic-tensor tests have not yet been executed in the available local environment (PyTorch is not installed).
 
-[Project board](https://github.com/users/swryee/projects/1) · [Repository](https://github.com/swryee/rgb-radar-fusion-modules)
+[Repository](https://github.com/swryee/rgb-radar-fusion-modules)
 
 ## What this demonstrates
 
