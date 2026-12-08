@@ -1,6 +1,6 @@
-# RGB–Radar Fusion Modules | 面试展示代码（待审阅）
+# RGB–Radar Fusion Modules | 面试展示代码
 
-**Status:** local review draft; not published. These are selected, data-free implementation excerpts from a larger detection research codebase, not a complete reproduction of its training pipeline. No evaluation numbers, datasets, weights or private paths are included.
+Selected, data-free implementation excerpts from a larger detection research codebase, not a complete reproduction of its training pipeline. No evaluation numbers, datasets, weights or private paths are included. This repository is public; its synthetic-tensor tests have not yet been executed in the available local environment (PyTorch is not installed).
 
 ## What this demonstrates
 
@@ -43,4 +43,4 @@ The example illustrates tensor interfaces rather than a trained end-to-end detec
 
 ## Provenance and disclosure review
 
-Selected from a server workspace belonging to the project owner. `fusion/consistency_group_gate.py` corresponds to `p4cgg_dev_v1/unit/consistency_group_gate.py`; `fusion/reliable_spatial_align.py` corresponds to `p4cgg_dev_v1/source/ultralytics/nn/modules/fusion/reliable_spatial_align.py`. Third-party framework sources and model checkpoints are not copied. The code was isolated for review; authorship and license permissions must be confirmed by the owner before publishing. No license is asserted here.
+Selected from the project owner's server workspace and released after the owner's review and confirmation of publication rights. `fusion/consistency_group_gate.py` corresponds to a standalone consistency-gate module; `fusion/reliable_spatial_align.py` corresponds to the standalone spatial-alignment module. Third-party framework sources and model checkpoints are not copied. No open-source license is asserted here; reuse permissions should be discussed with the owner.
